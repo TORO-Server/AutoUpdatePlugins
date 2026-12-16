@@ -1,12 +1,12 @@
 {
   "BlueMap": {
     "source": "modrinth:bluemap",
-    "version": "5.29-paper",
-    "file": "bluemap-5.29-paper.jar",
+    "version": "5.31-paper",
+    "file": "bluemap-5.31-paper.jar",
     "glob": "bluemap-*-paper.jar",
-    "url": "https://cdn.modrinth.com/data/swbUV1cr/versions/uHQIrUdf/bluemap-5.29-paper.jar",
-    "sha256": "7bf475936c26107d476c63151c76d5b49e865eebeada12c9e7d92155de877b9f",
-    "sha512": "e936198eaf7ea83429e1d08b8e2a5447dd359c0252e3410cb3cc101860c933abcc055462a11b034a4dd77b699da54017412ac73728860fd8b68a672c32d9926c"
+    "url": "https://cdn.modrinth.com/data/swbUV1cr/versions/wTJt3v7t/bluemap-5.31-paper.jar",
+    "sha256": "161b6001aa746a047bc42f4938c7f54d55bec43f380114002a6ce46522e8cc9a",
+    "sha512": "ddec861d90aabb375e88d5a646670d1a6a4c823e9c47ead5b973b9b62f4a4401bd23953c410f62c448e0beaf458cb839a268f88f11e17787bb400ca97a3d23f5"
   },
   "DiscordSRV": {
     "source": "modrinth:discordsrv",
@@ -28,12 +28,12 @@
   },
   "WorldGuard": {
     "source": "modrinth:worldguard",
-    "version": "7.0.21",
-    "file": "worldguard-bukkit-7.0.21.jar",
+    "version": "7.0.22",
+    "file": "worldguard-bukkit-7.0.22.jar",
     "glob": "worldguard-bukkit-*.jar",
-    "url": "https://cdn.modrinth.com/data/DKY9btbd/versions/fiHLM6oY/worldguard-bukkit-7.0.21.jar",
-    "sha256": "070223c535629f3f5d15f002388c1e3ae615a5f4ba051e7ccfb5d716540547a9",
-    "sha512": "4253b97627f93ea007d91e977c15f5f4a3219865589083fa3b523d8b15a2cfe26d71076c8eb98c0122e7fde618ad3fc44cb986dbd40a222f09678b91a98245c2"
+    "url": "https://cdn.modrinth.com/data/DKY9btbd/versions/dsmlZDF4/worldguard-bukkit-7.0.22.jar",
+    "sha256": "63cd44720f57312dc23bdeddab8996c4a9453f977ed7fece546fedb916e42291",
+    "sha512": "958173e572baccbad007232b9894ef91a2e18c4c3a7703ec690e1d8e7be973c76be5c4f9022455536cc3e7fff92e4a70b9cbcaefb00eebe46b4559e989d429ca"
   },
   "EssentialsXChat": {
     "source": "modrinth:essentialsx-chat-module",
@@ -64,30 +64,30 @@
   },
   "ImageFrame": {
     "source": "modrinth:imageframe",
-    "version": "2026.1.5",
-    "file": "ImageFrame-2026.1.5.0.jar",
+    "version": "2026.1.6",
+    "file": "ImageFrame-2026.1.6.0.jar",
     "glob": "ImageFrame-*.jar",
-    "url": "https://cdn.modrinth.com/data/lJFOpcEj/versions/dKkWOwRr/ImageFrame-2026.1.5.0.jar",
-    "sha256": "65b5c14eb6bd847f1cc0f4985efa95ab43d2f3e2f67dbaec2ecf3ea327fde9b1",
-    "sha512": "e9ee5cea569946767c125397550c7ca5bbcbe0d504832af216ec9d8dea99f532f4af80e0e9a17ee917c7fd78c10292ba3bbe61457947f19d3edf68bbf5f2f4a8"
+    "url": "https://cdn.modrinth.com/data/lJFOpcEj/versions/6krhHOy4/ImageFrame-2026.1.6.0.jar",
+    "sha256": "16f34cca7dbe363f6bc264af641b5ec945a8a475c3e8d61db8ae2173d3a34d4f",
+    "sha512": "ac4ff0eba72ebdfcf4fa93a4075a97071cb3d2201d60a441d5baa71d073aa27d247fc1a4c4b6d9422a9039a8f1b5a9c16b1e84418cfb03c17082987159714520"
   },
   "GSit": {
     "source": "modrinth:gsit",
-    "version": "3.8.0",
-    "file": "GSit-3.8.0.jar",
+    "version": "3.9.0",
+    "file": "GSit-3.9.0.jar",
     "glob": "GSit-*.jar",
-    "url": "https://cdn.modrinth.com/data/GOHbQGyX/versions/ybfOKLzp/GSit-3.8.0.jar",
-    "sha256": "ac6c759cf9601769e471579f9f6515e558d259e85d0068f22f99164f4ddae00f",
-    "sha512": "df3f3e1de5e466071330c7b96ce84508c445bde64470f18660ad1e06b07d13e540acf88495c5b925dfd922c3d18548fa5695936c750636da18cf01d3ee349470"
+    "url": "https://cdn.modrinth.com/data/GOHbQGyX/versions/qANr4L2u/GSit-3.9.0.jar",
+    "sha256": "6e27c8624c822fcb438757f6f7081161b650d823d4f227979287a9c1d2b16799",
+    "sha512": "482d2efdd861cb61e3917c5a0a7c8d05b710177c2d3a95003f4ecdd625db44e08437cf6b92e008457ad6f1e4cefe21565cdf251a82152db89973ad58198f4ee7"
   },
   "TrainCarts": {
     "source": "modrinth:traincarts",
-    "version": "2.0.3",
-    "file": "TrainCarts-2.0.3-1768.jar",
+    "version": "2.0.5",
+    "file": "TrainCarts-2.0.5-1787.jar",
     "glob": "TrainCarts-*.jar",
-    "url": "https://cdn.modrinth.com/data/7xgugLBo/versions/tczjSWCe/TrainCarts-2.0.3-1768.jar",
-    "sha256": "915402d2818acc5f0356c51f08c6a10e5252688c048c366659dd673cca78db9b",
-    "sha512": "450d33c2f1a75e161ea99dd69ad5751e554328152bf8a6d904b36211b220f543ca9ae9a4a175b32d682c451b5e6d0250031dc1d32472fc530081fb57da47fc94"
+    "url": "https://cdn.modrinth.com/data/7xgugLBo/versions/UuY7dxuK/TrainCarts-2.0.5-1787.jar",
+    "sha256": "b0c023a2d9c8164dcab64354d9584df9acc9f5ad980215d961ee2e0b6be2e964",
+    "sha512": "241a0b54ce666cd5da2136a0212c237aef975fa477b1c4bd227bff92d06db5416ca14974e6f5091cf483a2cd103f5a7ac2bd33c9fa9e46fe52a2c6d31266e726"
   },
   "BKCommonLib": {
     "source": "modrinth:bkcommonlib",
@@ -100,12 +100,12 @@
   },
   "Multiverse-Core": {
     "source": "modrinth:multiverse-core",
-    "version": "5.8.2",
-    "file": "multiverse-core-5.8.2.jar",
+    "version": "5.8.3",
+    "file": "multiverse-core-5.8.3.jar",
     "glob": "multiverse-core-*.jar",
-    "url": "https://cdn.modrinth.com/data/3wmN97b8/versions/de7TbcZG/multiverse-core-5.8.2.jar",
-    "sha256": "792252b6bbcf17c94ab8385e595281c830d7a40c946aea1832d8a010702bb630",
-    "sha512": "1165c96755229583477d120485b49ddf731f44a97e17b99f955892e8e90d1f6b24d2e06bd15b6fc4240197c32970592a2af2febe31044afed949dc2d722d17a8"
+    "url": "https://cdn.modrinth.com/data/3wmN97b8/versions/otREunWG/multiverse-core-5.8.3.jar",
+    "sha256": "7d573bcf796960f9d389a5e686a427e59205d199d817c95a80590f144751efa2",
+    "sha512": "5857878c299a466bbe55da4d4566c9d9693559306eed45a6667e003759b20b19336fdd332cae56a86e26278661b6283c5986fe31dce6cac92d6cc9e7d3926acc"
   },
   "FreedomChat": {
     "source": "modrinth:freedomchat",
