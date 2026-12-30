@@ -136,12 +136,12 @@
   },
   "WESV": {
     "source": "modrinth:wesv",
-    "version": "2.1.10",
-    "file": "WorldEditSelectionVisualizer-2.1.10.jar",
+    "version": "2.1.11",
+    "file": "WorldEditSelectionVisualizer-2.1.11.jar",
     "glob": "WorldEditSelectionVisualizer-*.jar",
-    "url": "https://cdn.modrinth.com/data/irvQvXtE/versions/QJkYgQDu/WorldEditSelectionVisualizer-2.1.10.jar",
-    "sha256": "5897fd8de2fafa3fadcde94bb4e48d69047817548bcb9190254190a596509bd2",
-    "sha512": "a760d432eacc37b38c536a1ff216c11e06721e6f3c639a22bc5c494708d56d19c37f180b7f561c753cd6a82effb1c617fc41f6c435c6c385411a43c7c12eb924"
+    "url": "https://cdn.modrinth.com/data/irvQvXtE/versions/lW7AAEix/WorldEditSelectionVisualizer-2.1.11.jar",
+    "sha256": "53aa957e2588e8853bc77c740adb8e41023b9e702de9ec3a4e185130aa318a3b",
+    "sha512": "6ff7254e7a6c211c30fea7f8534493a512c4127ff5c36212f5a4dea2c3eca83fdc9deaba8f608016d9b3a44f9c4bef4a1332ebaceeb49cabf612d033ce070f94"
   },
   "Vault": {
     "source": "github:MilkBowl/Vault",
